@@ -7,6 +7,7 @@ Help everyone reach their destination by jumping into the busses. As the game pr
 ## Gameplay Mechanics
 
 A casual endless game where the player is supposed to let people jump exactly at busses' doors by swiping while the busses are speeding up,  the world contains the passengers(player), busses.
+
 Keep everybody alive, collect power-ups to enable playing in slo-mo.
 
 ## Level Design
