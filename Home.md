@@ -12,7 +12,7 @@ Keep everybody alive, collect power-ups to enable playing in slo-mo.
 
 ## Level Design
 
-Endless game, non-level based
+Endless game, not level based
 
 ## Technical
 
