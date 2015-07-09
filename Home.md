@@ -2,7 +2,7 @@
 
 ## Objective
 
-Help everyone reach their destination by jumping into the busses. As the game progresses, you will need to swipe faster.
+Help everyone reach their destination by jumping into the busses. As the game progresses, you will need to swipe faster. Endless fun.
 
 ## Gameplay Mechanics
 
