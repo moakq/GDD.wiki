@@ -1,29 +1,33 @@
-# Shuttle Mania
+# Freeze Frame
 
 ## Objective
 
-Help everyone reach their destination by jumping into the busses. As the game progresses, you will need to swipe faster. Endless fun :P.
+Stop accidents from happening by manipulating the physics of colliding objects.
 
 ## Gameplay Mechanics
 
-A casual endless game where the player is supposed to let people jump exactly at busses' doors by swiping while the busses are speeding up,  the world contains the passengers(player), busses.
-
-Keep everybody alive, collect power-ups to enable playing in slo-mo.
+￼● Controls: Touch screen (Design For Phones)
+● Top View
+● Countdown timer
+● Slipstream meter: To slow time down even more ● Movable objects
 
 ## Level Design
 
-Endless game, not level based
+￼● Step 1: The accident is about to happen but time slows down.
+● Step 2: Change the trajectory of objects in scene to prevent accident.
+● Step 3: Time speeds up and you see the result.
 
 ## Technical
 
 ### Scenes
 * Main Menu
+* Levels
 * Gameplay
 * Highest Score
 * Credits
 
 ### Controls/Input
-Swipe to jump vs Tap to jump
+Swipe to change the trajectory of the objects
 
 ### Classes/CCBs
 * Scenes
@@ -37,4 +41,19 @@ Swipe to jump vs Tap to jump
 ## MVP Milestones
 
 ### Week 1
-   Prototype with simple gameplay as a proof of concept
+   July 22: 1. Review related materials from summer academy
+            2. Create a prototype with basic mechanics (not nesscary playable but must have general elements of gameplay )
+  July 23: 1. Update some game assets
+           2. First 3 levels
+### Week 2
+  July 27: 1. Collecting feedback from Make School
+
+  July 28: 1. Polishing the gameplay (improving physics)
+           2. Polishing game assets
+           3. Working on music and soundFX
+
+### Week 3
+           1. Getting feedback from kids, and non-technical friends
+           2. Finalizing
+           3. Creating a landing page and a demo video
+           4. Shipping to the App Store
