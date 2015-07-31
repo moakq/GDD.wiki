@@ -57,3 +57,6 @@ Swipe to change the trajectory of the objects
            2. Finalizing
            3. Creating a landing page and a demo video
            4. Shipping to the App Store
+### Google Drive Document (Updates):
+
+[Freeze Frame Google Doc](https://drive.google.com/open?id=1tmwfkN0lvnXwkQohodXny8CPL_YXjjF3Xw9uqz74dU4)
